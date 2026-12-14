@@ -1,15 +1,50 @@
-# 💫 About Me:
-\\I'm currently working on: Developing the CSD Station Document Intelligence Engine (DIE), a cognitive compiler designed to transform unstructured data from documents.<br>\\I'm looking to collaborate on: Expanding the multimodal capabilities and cloud integrations for CSD Station, particularly with services like Google, and enhancing its ability to orchestrate complex document workflows. I'm also open to exploring new applications for cognitive compilers in various domains.<br>\\I'm looking for help with: Fine-tuning AI models for specific document analysis challenges.<br>\\I'm currently learning: Advanced techniques in multimodal AI with Google Vertex AI and Gemini, deep dives into serverless architectures on Google Cloud Platform.<br>\\Ask me about: CSD Station Document Intelligence Engine, cognitive compilers, semantic document analysis, Gemini for data extraction and synthesis, and building robust full-stack applications.<br>\\Fun fact: I take domain from the king of rap, rocciamusic.com! 
+<p align="center">
+  <img src="header.svg" alt="TheRealGallo: rapper, builder, founder of Roccia Industries" width="100%">
+</p>
 
+<h3 align="center">👑 Long live the king. The crown is open source.</h3>
 
-## 🌐 Socials:
-[![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:csd.station.ai@gmail.com) 
+<p align="center">
+  <a href="https://rocciamusic.com"><img src="https://img.shields.io/badge/rocciamusic.com-2bb24c?style=for-the-badge&logo=applemusic&logoColor=white" alt="rocciamusic.com"></a>
+  <a href="https://github.com/TheRealGalli/rocciamusic-mcp"><img src="https://img.shields.io/badge/Roccia%20Music%20MCP-111111?style=for-the-badge&logo=github&logoColor=white" alt="Roccia Music MCP"></a>
+  <img src="https://img.shields.io/badge/based%20in-Italy%20🇮🇹-111111?style=for-the-badge" alt="Based in Italy">
+</p>
 
-# 💻 Tech Stack:
-![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white) ![LaTeX](https://img.shields.io/badge/latex-%23008080.svg?style=for-the-badge&logo=latex&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![mlflow](https://img.shields.io/badge/mlflow-%23d9ead3.svg?style=for-the-badge&logo=numpy&logoColor=blue) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Airbnb](https://img.shields.io/badge/Airbnb-%23ff5a5f.svg?style=for-the-badge&logo=Airbnb&logoColor=white) ![Unreal Engine](https://img.shields.io/badge/unrealengine-%23313131.svg?style=for-the-badge&logo=unrealengine&logoColor=white)
+---
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark)
+### 🎤 Who
 
+Rapper first. I build the things I wish existed, then I give them away.
+Music, games and tools under one roof: **Roccia Industries**.
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+### 🔥 Right now
+
+**[Roccia Music MCP](https://github.com/TheRealGalli/rocciamusic-mcp)**: give your AI one link and it makes real music.
+Beats, songs, film and game scores, sound design. 3,000+ free sounds, real instruments, an engine that mixes and
+masters. Free forever, made in collaboration with Claude.
+
+> *"Install this and make me a beat."* That's the whole manual.
+
+### 🏰 The kingdom
+
+| | |
+|---|---|
+| 🎵 **[Roccia Music](https://github.com/TheRealGalli/RocciaMusic)** | the label, the sound, the crown |
+| 🎮 **[Roccia Games](https://github.com/TheRealGalli/RocciaGames)** | worlds to play in |
+| 🃏 **[Roccia Cards](https://github.com/TheRealGalli/RocciaCards)** | cards worth keeping |
+| 💎 **[Roccia Karats](https://github.com/TheRealGalli/RocciaKarats)** | shine, certified |
+| 🧪 **[Roccia Elixir](https://github.com/TheRealGalli/RocciaElixir)** | the potion |
+| ⚙️ **[Roccia Tech](https://github.com/TheRealGalli/RocciaTech)** | the engine room |
+
+### 🛠️ Weapons of choice
+
+![Python](https://img.shields.io/badge/python-111?style=flat-square&logo=python&logoColor=ffdd54)
+![TypeScript](https://img.shields.io/badge/typescript-111?style=flat-square&logo=typescript&logoColor=3178c6)
+![React](https://img.shields.io/badge/react-111?style=flat-square&logo=react&logoColor=61dafb)
+![Node.js](https://img.shields.io/badge/node.js-111?style=flat-square&logo=nodedotjs&logoColor=6da55f)
+![Claude](https://img.shields.io/badge/claude-111?style=flat-square&logo=anthropic&logoColor=d97757)
+![FL Studio](https://img.shields.io/badge/fl%20studio-111?style=flat-square&logo=flstudio&logoColor=ff7f00)
+![Unreal Engine](https://img.shields.io/badge/unreal-111?style=flat-square&logo=unrealengine&logoColor=white)
+![Figma](https://img.shields.io/badge/figma-111?style=flat-square&logo=figma&logoColor=f24e1e)
+
+<p align="center"><sub>👑 stay humble, ship loud 👑</sub></p>
